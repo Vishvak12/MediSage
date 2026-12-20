@@ -1,0 +1,31 @@
+digraph flow {
+  label="MediSage RAG pipeline: decision flow for one note"; labelloc=t;
+  fontname="Segoe UI"; dpi=150; ranksep=0.3;
+  node [fontname="Segoe UI", fontsize=11, shape=box, style="rounded,filled", fillcolor="#d7f2e0", color="#008a17"];
+  edge [fontname="Segoe UI", fontsize=9, color="#666666"];
+  start [label="Note in", shape=oval, fillcolor="#eeeeee", color="#666666"];
+  allergy [label="Extract allergies: allergens / [] none known / None unknown"];
+  bm25 [label="BM25 score every guideline chunk"];
+  floor [label="Best score ≥ 4.0?", shape=diamond, style=filled, fillcolor="#fff4d6", color="#d28e05"];
+  abstain [label="INSUFFICIENT_EVIDENCE\nno recommendation", fillcolor="#fde0e0", color="#ec4647"];
+  backend [label="LLM backend set?", shape=diamond, style=filled, fillcolor="#fff4d6", color="#d28e05"];
+  llm [label="Qwen3, temperature 0, JSON mode\nprompt: use only the passages, cite ids", fillcolor="#dbe9fb", color="#257de0"];
+  stub [label="Offline stub: drugs from top chunk"];
+  json [label="Valid JSON?", shape=diamond, style=filled, fillcolor="#fff4d6", color="#d28e05"];
+  invalid [label="INVALID_OUTPUT\nno recommendation", fillcolor="#fde0e0", color="#ec4647"];
+  cite [label="For each drug:\ncites a retrieved chunk\nthat names it?", shape=diamond, style=filled, fillcolor="#fff4d6", color="#d28e05"];
+  drop [label="Drop, list in 'dropped'", fillcolor="#fde0e0", color="#ec4647"];
+  status [label="Allergy status?", shape=diamond, style=filled, fillcolor="#fff4d6", color="#d28e05"];
+  unknown [label="warn: confirm allergies first", fillcolor="#fff4d6", color="#d28e05"];
+  none [label="ok"];
+  clash [label="Clashes, or unrecognised drug?", shape=diamond, style=filled, fillcolor="#fff4d6", color="#d28e05"];
+  block [label="block", fillcolor="#fde0e0", color="#ec4647"];
+  ok2 [label="ok"];
+  start -> allergy -> bm25 -> floor;
+  floor -> abstain [label="no"]; floor -> backend [label="yes"];
+  backend -> llm [label="yes"]; backend -> stub [label="no"];
+  llm -> json; json -> invalid [label="no"]; json -> cite [label="yes"]; stub -> cite;
+  cite -> drop [label="no"]; cite -> status [label="yes"];
+  status -> unknown [label="None"]; status -> none [label="[]"]; status -> clash [label="allergens"];
+  clash -> block [label="yes"]; clash -> ok2 [label="no"];
+}

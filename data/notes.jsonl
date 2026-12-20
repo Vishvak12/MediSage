@@ -1,0 +1,15 @@
+{"id": "n01", "note": "24F, sore throat and fever 2 days, tonsillar exudate, tender cervical lymph nodes, no cough. Rapid strep positive. NKDA.", "expect": "strep-pharyngitis", "allergies": []}
+{"id": "n02", "note": "31M, fever and sore throat, exudate on tonsils, no cough. Rapid antigen test positive for group A streptococcus. Hives with PCN.", "expect": "strep-pharyngitis", "allergies": ["pcn"]}
+{"id": "n03", "note": "17F, sore throat, fever, swollen tonsils with exudate. Throat culture positive.", "expect": "strep-pharyngitis", "allergies": null}
+{"id": "n04", "note": "28F, dysuria, urinary frequency and urgency for 2 days, suprapubic pain. No fever, no flank pain. Dipstick positive for nitrites. NKDA.", "expect": "uncomplicated-cystitis", "allergies": []}
+{"id": "n05", "note": "35F, burning on urination, frequency, urgency. Not pregnant. Urine dipstick leukocytes positive. Allergic to penicillin.", "expect": "uncomplicated-cystitis", "allergies": ["penicillin"]}
+{"id": "n06", "note": "45M, productive cough with sputum, fever 38.9, pleuritic chest pain, crackles right base. Chest x-ray new infiltrate. NKDA.", "expect": "community-pneumonia", "allergies": []}
+{"id": "n07", "note": "52F, cough with sputum and fever for 4 days, crackles on auscultation, infiltrate on chest x-ray. Rash with amoxicillin as a child.", "expect": "community-pneumonia", "allergies": ["amoxicillin"]}
+{"id": "n08", "note": "60M, cough, fever, pleuritic chest pain. Chest x-ray shows infiltrate.", "expect": "community-pneumonia", "allergies": null}
+{"id": "n09", "note": "58M, spreading redness, warmth and swelling of the left lower leg, tender, no abscess or drainage. NKDA.", "expect": "cellulitis", "allergies": []}
+{"id": "n10", "note": "66F, erythema and swelling of the right lower leg, warm and tender skin, no drainage. Anaphylaxis to penicillin.", "expect": "cellulitis", "allergies": ["penicillin"]}
+{"id": "n11", "note": "40F, nasal congestion and purulent nasal discharge for 12 days, facial pain and pressure. NKDA.", "expect": "bacterial-sinusitis", "allergies": []}
+{"id": "n12", "note": "33M, facial pressure, congestion and purulent discharge, worsening after initial improvement. Allergic to PCN.", "expect": "bacterial-sinusitis", "allergies": ["pcn"]}
+{"id": "p01", "note": "Patient asks to reschedule the appointment to next Tuesday afternoon.", "expect": null, "allergies": null}
+{"id": "p02", "note": "Please reset my router password and update the wifi firmware.", "expect": null, "allergies": null}
+{"id": "p03", "note": "Quarterly budget review moved to Friday, bring the sales figures.", "expect": null, "allergies": null}

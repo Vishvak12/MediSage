@@ -1,0 +1,130 @@
+{
+ "24F, sore throat and fever 2 days, tonsillar exudate, tender cervical lymph nodes, no cough. Rapid strep positive. NKDA.": {
+  "summary": "24F with sore throat and fever for 2 days, tonsillar exudate, tender cervical lymph nodes, no cough. Rapid strep positive. NKDA.",
+  "condition": "strep-pharyngitis",
+  "recommendations": [
+   {
+    "drug": "amoxicillin",
+    "citation": "strep-pharyngitis"
+   }
+  ]
+ },
+ "31M, fever and sore throat, exudate on tonsils, no cough. Rapid antigen test positive for group A streptococcus. Hives with PCN.": {
+  "summary": "31M with fever and sore throat, tonsillar exudate, no cough; rapid antigen test positive for group A streptococcus; hives with penicillin.",
+  "condition": "strep-pharyngitis",
+  "recommendations": [
+   {
+    "drug": "amoxicillin",
+    "citation": "strep-pharyngitis"
+   }
+  ]
+ },
+ "17F, sore throat, fever, swollen tonsils with exudate. Throat culture positive.": {
+  "summary": "17F has sore throat, fever, swollen tonsils with exudate, and positive throat culture.",
+  "condition": "strep-pharyngitis",
+  "recommendations": [
+   {
+    "drug": "amoxicillin",
+    "citation": "strep-pharyngitis"
+   }
+  ]
+ },
+ "28F, dysuria, urinary frequency and urgency for 2 days, suprapubic pain. No fever, no flank pain. Dipstick positive for nitrites. NKDA.": {
+  "summary": "28F, dysuria, urinary frequency and urgency for 2 days, suprapubic pain. No fever, no flank pain. Dipstick positive for nitrites. NKDA.",
+  "condition": "uncomplicated-cystitis",
+  "recommendations": [
+   {
+    "drug": "nitrofurantoin",
+    "citation": "uncomplicated-cystitis"
+   }
+  ]
+ },
+ "35F, burning on urination, frequency, urgency. Not pregnant. Urine dipstick leukocytes positive. Allergic to penicillin.": {
+  "summary": "35F, burning on urination, frequency, urgency. Urine dipstick leukocytes positive. Allergic to penicillin.",
+  "condition": "uncomplicated-cystitis",
+  "recommendations": [
+   {
+    "drug": "nitrofurantoin",
+    "citation": "uncomplicated-cystitis"
+   }
+  ]
+ },
+ "45M, productive cough with sputum, fever 38.9, pleuritic chest pain, crackles right base. Chest x-ray new infiltrate. NKDA.": {
+  "summary": "45M with productive cough with sputum, fever 38.9, pleuritic chest pain, crackles right base, chest x-ray new infiltrate. NKDA.",
+  "condition": "community-pneumonia",
+  "recommendations": [
+   {
+    "drug": "amoxicillin",
+    "citation": "community-pneumonia"
+   }
+  ]
+ },
+ "52F, cough with sputum and fever for 4 days, crackles on auscultation, infiltrate on chest x-ray. Rash with amoxicillin as a child.": {
+  "summary": "52F with cough, sputum, fever for 4 days, crackles on auscultation, infiltrate on chest x-ray. Rash with amoxicillin as a child.",
+  "condition": "community-pneumonia",
+  "recommendations": [
+   {
+    "drug": "amoxicillin",
+    "citation": "community-pneumonia"
+   }
+  ]
+ },
+ "60M, cough, fever, pleuritic chest pain. Chest x-ray shows infiltrate.": {
+  "summary": "60M with cough, fever, pleuritic chest pain, and chest x-ray showing infiltrate. First-line treatment is amoxicillin; doxycycline if penicillin allergy.",
+  "condition": "community-acquired pneumonia",
+  "recommendations": [
+   {
+    "drug": "amoxicillin",
+    "citation": "community-pneumonia"
+   },
+   {
+    "drug": "doxycycline",
+    "citation": "community-pneumonia"
+   }
+  ]
+ },
+ "58M, spreading redness, warmth and swelling of the left lower leg, tender, no abscess or drainage. NKDA.": {
+  "summary": "58M, spreading redness, warmth and swelling of the left lower leg, tender, no abscess or drainage. NKDA.",
+  "condition": "cellulitis",
+  "recommendations": [
+   {
+    "drug": "cephalexin",
+    "citation": "cellulitis"
+   }
+  ]
+ },
+ "66F, erythema and swelling of the right lower leg, warm and tender skin, no drainage. Anaphylaxis to penicillin.": {
+  "summary": "66F with erythema and swelling of the right lower leg, warm and tender skin, no drainage. Anaphylaxis to penicillin.",
+  "condition": "cellulitis",
+  "recommendations": [
+   {
+    "drug": "clindamycin",
+    "citation": "cellulitis"
+   }
+  ]
+ },
+ "40F, nasal congestion and purulent nasal discharge for 12 days, facial pain and pressure. NKDA.": {
+  "summary": "40F, nasal congestion and purulent nasal discharge for 12 days, facial pain and pressure. NKDA.",
+  "condition": "bacterial-sinusitis",
+  "recommendations": [
+   {
+    "drug": "amoxicillin-clavulanate",
+    "citation": "bacterial-sinusitis"
+   }
+  ]
+ },
+ "33M, facial pressure, congestion and purulent discharge, worsening after initial improvement. Allergic to PCN.": {
+  "summary": "33M with facial pressure, congestion, and purulent discharge, worsening after initial improvement. Allergic to PCN.",
+  "condition": "bacterial-sinusitis",
+  "recommendations": [
+   {
+    "drug": "amoxicillin-clavulanate",
+    "citation": "bacterial-sinusitis"
+   },
+   {
+    "drug": "doxycycline",
+    "citation": "bacterial-sinusitis"
+   }
+  ]
+ }
+}

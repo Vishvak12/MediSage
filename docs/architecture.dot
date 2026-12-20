@@ -1,0 +1,20 @@
+digraph MediSage {
+  label="MediSage components (green = deterministic code, blue = LLM, grey = data)"; labelloc=t;
+  rankdir=LR; fontname="Segoe UI"; dpi=150; nodesep=0.35;
+  node [shape=box, style="rounded,filled", fontname="Segoe UI", fontsize=11, fillcolor="#d7f2e0", color="#008a17"];
+  edge [fontname="Segoe UI", fontsize=9, color="#666666"];
+  note [label="Clinical note\n(synthetic)", fillcolor="#eeeeee", color="#666666"];
+  corpus [label="data/guidelines.md\n5 conditions, 1 chunk each", shape=cylinder, fillcolor="#eeeeee", color="#666666"];
+  ext [label="Allergy extractor\nrag.extract_allergies\nallergens | [] | None"];
+  ret [label="BM25 retriever\nrag.retrieve\ntop 3, floor 4.0"];
+  gen [label="Generator\nQwen3 (local Ollama / OpenRouter / HF)\nor offline stub\n→ JSON: summary, condition, cited drugs", fillcolor="#dbe9fb", color="#257de0"];
+  val [label="Citation validator\nrag.validate"];
+  chk [label="Allergy review\nallergy.review\nblock | warn | ok"];
+  out [label="Output\nsummary + labelled drugs\n+ dropped list", fillcolor="#eeeeee", color="#666666"];
+  ev [label="eval.py\nvalidator on vs off", shape=note, fillcolor="#fff4d6", color="#d28e05"];
+  note -> ext; note -> ret; corpus -> ret;
+  ret -> gen [label="passages"]; note -> gen;
+  gen -> val [label="drugs + citations"]; ret -> val [label="retrieved ids"];
+  val -> chk [label="kept drugs"]; ext -> chk [label="allergy status"];
+  chk -> out; ev -> note [style=dashed, label="15 test notes"];
+}
