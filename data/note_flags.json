@@ -1,0 +1,12 @@
+{
+ "n01": ["sore throat", "fever", "swollen lymph nodes"],
+ "n02": ["sore throat", "fever"],
+ "n03": ["sore throat", "fever", "swollen or red tonsils"],
+ "n04": ["painful urination", "frequent urination", "suprapubic pain"],
+ "n05": ["painful urination", "frequent urination"],
+ "n06": ["cough", "coughing up sputum", "fever", "sharp chest pain"],
+ "n07": ["cough", "coughing up sputum", "fever"],
+ "n08": ["cough", "fever", "sharp chest pain"],
+ "n11": ["nasal congestion", "coryza", "facial pain"],
+ "n12": ["nasal congestion", "coryza", "facial pain"]
+}
